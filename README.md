@@ -69,12 +69,14 @@ Sa double compétence de technicien et de comédien lui vaut d’être sollicit�
 
 Il joue le rôle du grand Zarathoustra dans “Show buzz“ \*de Rached M’dini, dont il a produit les premiers films.
 
+<https://www.imdb.com/fr/name/nm2637654/>
+
+Le film Show Buzz de Rached M’dini se termine avec un plan sur Guy Desdames aux commandes de sa machine Orphée. Rached M’dini donne à Orphée le pouvoir de commander le dénouement de l’histoire qui n’aurait pas connu de fin sans le regard privilégié offert par cet instrument, facilitant l’architecture du montage et permettant de faire dire aux acteurs ce qui est opportun pour l’économie artistique de l’œuvre.
+
 {% include youtube.html
     title="Guy Desdames dans Show Buzz de Rashed M’dini"
     id="aI9F2mKMrt4"
 %}
-
-<https://www.imdb.com/fr/name/nm2637654/>
 
 En 2015, il joue le rôle de Patrice Durand (alias DSK), interprétation en anglais, dans le film The American Banker réal Jeff Espanol, prod FTM INC 7095 Hollywood
 
@@ -121,5 +123,3 @@ Dépôt légal à la BNF 0000001218328
 
 Ce tableau serait incomplet sans la touche de distance amusée qui lui valut d’être intronisé Beurdignaud dans une fratrie de joyeux drilles, les Beurdins de Bourbon-Lancy.
 <https://www.lejsl.com/societe/2022/09/24/la-fratrie-des-beurdins-intronise-un-beurdiniaud-aux-multiples-facettes-artistiques>
-
-Le film Show Buzz de Rached M’dini se termine avec un plan sur Guy Desdames aux commandes de sa machine Orphée. Rached M’dini donne à Orphée le pouvoir de commander le dénouement de l’histoire qui n’aurait pas connu de fin sans le regard privilégié offert par cet instrument, facilitant l’architecture du montage et permettant de faire dire aux acteurs ce qui est opportun pour l’économie artistique de l’œuvre.
