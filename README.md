@@ -16,9 +16,9 @@ Guy Desdames est né le 30 septembre 1948 en Bourgogne, ce qui lui vaudra un go�
 De courtes études techniques lui permettent de trouver très tôt un premier travail de dessinateur industriel dans une grande entreprise de construction électrique de la ville de Mâcon où il suit les cours du CNAM qui le mèneront à la qualification d’ingénieur en électrotechnique.
 Ses goûts pour le graphisme feront évoluer son travail de dessinateur industriel vers celui de dessinateur catalogue, qu’il complète avec la photographie apprise en autodidacte grâce à d’heureuses rencontres faites pendant son séjour à Madagascar, où il a été envoyé comme infirmier après une formation expresse dispensée par le service santé de l’armée française.
 
-Ses inclinations et son entourage le conduisent très vite à se manifester dans des domaines artistiques, dans un premier temps au sein de la troupe de théâtre mâconnaise “Les Histrions“, dirigée par Pierre Littner.
+Ses inclinations et son entourage le conduisent très vite à se manifester dans des domaines artistiques, dans un premier temps au sein de la troupe de théâtre mâconnaise _Les Histrions_, dirigée par Pierre Littner.
 
-La prestation de Jean Pierre Sentier jouant le rôle de Guillaume Nogaret dans le Procès des Templiers aura sur lui un effet durable, lui donnant l’audace d’être le personnage principal de son premier court métrage expérimental “L’appétit chez les cannibales“ dont il compose également la musique originale. Il sera remarqué en 1975 aux Rencontres cinématographiques des jeunes auteurs de Belfort (non compétitives) dont le jury est présidé par Armand Deleule (dit Chartier) et un conseil des sages placé sous le regard du peintre cinéaste Robert Lapoujade et celui du critique cinéma Rui Nogueira.
+La prestation de Jean Pierre Sentier jouant le rôle de Guillaume Nogaret dans le Procès des Templiers aura sur lui un effet durable, lui donnant l’audace d’être le personnage principal de son premier court métrage expérimental _L’appétit chez les cannibales_ dont il compose également la musique originale. Il sera remarqué en 1975 aux Rencontres cinématographiques des jeunes auteurs de Belfort (non compétitives) dont le jury est présidé par Armand Deleule (dit Chartier) et un conseil des sages placé sous le regard du peintre cinéaste Robert Lapoujade et celui du critique cinéma Rui Nogueira.
 
 Sa vocation est trouvée. Il abandonne l’industrie, devient comédien professionnel. Avec Annick Michaud et Roger Bardelot il fonde la troupe du "Théâtre du temps qu’il fait" qui produira des spectacles pour le jeune public et aussi avec deux autres mâconnais passionnés de cinéma, Jacques Donjon et Jean Monnier, il crée Arcane Films une société de production cinéma indépendante qui produira de nombreux documentaires de création axés principalement sur la société viticole qui constitue leur bassin culturel.
 Cette activité dépassant le cadre de la production cinéma stricto sensu prendra l’allure d’une animation culturelle dont la presse rendra compte régulièrement.
@@ -26,7 +26,7 @@ Une association loi de 1901, l’ARAC est créé pour administrer ce pôle audio
 
 Avec FR3 Bourgogne (aujourd’hui France 3) où il est JRI pigiste il produit une série télévisée de 5 épisodes "Les mémoires d’Alfred" consacrée à la vie de Monsieur Picollet, un de ces vignerons du Moulin à vent qui ont bâti la réputation des vins du Beaujolais.
 
-Avec le concours du GREC (groupe de Recherche et d’Essais Cinématographiques), Guy Desdames réalise son deuxième film expérimental “Élixir de Vie“ soutenu par Jean Rouch et présenté au CNC en 1985.
+Avec le concours du GREC (groupe de Recherche et d’Essais Cinématographiques), Guy Desdames réalise son deuxième film expérimental _Élixir de Vie_ soutenu par Jean Rouch et présenté au CNC en 1985.
 
 Les cinéphiles mâconnais l’élisent président de leur cinéclub l’Embobiné, en 1985
 
@@ -65,9 +65,9 @@ et crée des formations
 pour promouvoir ce secteur où il apporte également un algorithme synchronisant le code temporel des systèmes PAL SECAM avec le NTSC drop-frame qui facilitera les échanges de programmes entre l’Europe et le continent américain.
 <https://phonations.github.io/fr>
 
-Sa double compétence de technicien et de comédien lui vaut d’être sollicité par différents studios de la place parisienne où il assure les travaux de finition de nombreux films notamment la série des “Nestor Burma“ dans laquelle Guy Marchand tient le rôle principal. <https://www.imdb.com/fr/name/nm2637654/>
+Sa double compétence de technicien et de comédien lui vaut d’être sollicité par différents studios de la place parisienne où il assure les travaux de finition de nombreux films notamment la série des _Nestor Burma_ dans laquelle Guy Marchand tient le rôle principal. <https://www.imdb.com/fr/name/nm2637654/>
 
-Il joue le rôle du grand Zarathoustra dans “Show buzz“ \*de Rached M’dini, dont il a produit les premiers films.
+Il joue le rôle du grand Zarathoustra dans _Show buzz_ \*de Rached M’dini, dont il a produit les premiers films.
 
 <https://www.imdb.com/fr/name/nm2637654/>
 
@@ -80,7 +80,7 @@ Le film Show Buzz de Rached M’dini se termine avec un plan sur Guy Desdames au
 
 En 2015, il joue le rôle de Patrice Durand (alias DSK), interprétation en anglais, dans le film The American Banker réal Jeff Espanol, prod FTM INC 7095 Hollywood
 
-Il prête son dos et sa silhouette à Léo Ferré dans le web doc “Léo Ferré un homme libre“, réalisation Natalie Frassoni, prod Lady Birds Films Paris.
+Il prête son dos et sa silhouette à Léo Ferré dans le web doc _Léo Ferré un homme libre_, réalisation Natalie Frassoni, prod Lady Birds Films Paris.
 <https://www.capuseen.com/films/7787-leo-ferre-un-homme-libre>
 
 Gérard Courant lui a consacré le Cinématon N° 2875, dans sa série de portraits de personnalités des arts et du spectacle.
@@ -107,18 +107,18 @@ En 1983 il prend l’initiative de l’exposition des travaux du peintre graveur
 
 Son parcours riche d’expériences diverses
 <https://rxcmusic.bandcamp.com/track/comptoir-feat-guy-desdames>
-lui inspire un premier récit “Les Très Riches Heures du Chevalier des Dames“ où il fait l’apologie de l’amour, ce qui le range dans une catégorie ne présentant aucun danger, sauf que l’amour est un domaine si vaste qu’on peut aimer des choses que d’autres n’aiment pas. C’est là que les points de vue se divisent et comme ça que commencent les confits.
+lui inspire un premier récit _Les Très Riches Heures du Chevalier des Dames_ où il fait l’apologie de l’amour, ce qui le range dans une catégorie ne présentant aucun danger, sauf que l’amour est un domaine si vaste qu’on peut aimer des choses que d’autres n’aiment pas. C’est là que les points de vue se divisent et comme ça que commencent les confits.
 ISBN 979-10-415-0296-7
 
-Alors dans “Les Cahiers du Beurdin“, il adopte un angle inattendu en nous prévenant des risques de la croyance, qui a abusé tant d’âmes.
+Alors dans _Les Cahiers du Beurdin_, il adopte un angle inattendu en nous prévenant des risques de la croyance, qui a abusé tant d’âmes.
 En conséquence il vaut mieux se fier à notre expérience pour avancer sainement. Il est donc utile, voire indispensable de connaître le passé pour comprendre le présent et pour envisager l’avenir, appliquer la même logique.
 ISBN 979-10-976-3610-4
 
-“On ne naît pas Parisien, on le devient“ est son autobiographie et ce sont carrément des millénaires qu’il ne se gêne pas d’ausculter depuis le fond de son lit.
+_On ne naît pas Parisien, on le devient_ est son autobiographie et ce sont carrément des millénaires qu’il ne se gêne pas d’ausculter depuis le fond de son lit.
 En réalité, cette acuité ne lui vient-elle pas de la simplicité des tréfonds de ses origines rurales où tout doit se faire en interaction avec les lois dictées par la nature, le cosmos.
 ISBN 979-10-415-3881-2
 
-“Sous le ciel de la rue Saint Denis“ est une monographie qu’il consacre au quartier où il partage des jours heureux avec son voisinage en faisant tomber quelques idées reçues, par exemple celle selon laquelle les Parisiens ne seraient pas sociables et avec une même facilité, quelques mythes qu’il est bon de voir enfin éclairés au coin du bon sens.
+_Sous le ciel de la rue Saint Denis_ est une monographie qu’il consacre au quartier où il partage des jours heureux avec son voisinage en faisant tomber quelques idées reçues, par exemple celle selon laquelle les Parisiens ne seraient pas sociables et avec une même facilité, quelques mythes qu’il est bon de voir enfin éclairés au coin du bon sens.
 Dépôt légal à la BNF 0000001218328
 
 Ce tableau serait incomplet sans la touche de distance amusée qui lui valut d’être intronisé Beurdignaud dans une fratrie de joyeux drilles, les Beurdins de Bourbon-Lancy.
