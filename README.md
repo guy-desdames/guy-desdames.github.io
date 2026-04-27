@@ -51,7 +51,7 @@ Tout en traitant la synchronisation d’auditoriums présentant de grandes compl
 
 _La machine Orphée développée par Guy Desdames_
 
-<img src="machine-orphee.webp" alt="Description" width="500"/>
+![La machine Orphée développée par Guy Desdames](machine-orphee.webp)
 
 Cet outil réalisera dans ce secteur le pont avec les techniques numériques qui se mettent en place avec la généralisation de l’usage de l’ordinateur pour lequel le Centre National du Cinéma et de l’Image animée aidera significativement Guy Desdames dans la mission qui l’incombe dorénavant pour la modernisation de cette branche des industries techniques. Il organise régulièrement des événements
 <https://www.leparisien.fr/seine-saint-denis-93/ici-il-y-a-un-authentique-dynamisme-18-03-2003-2003914398.php>
