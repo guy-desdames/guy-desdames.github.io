@@ -121,8 +121,10 @@ ISBN 979-10-415-3881-2
 _Sous le ciel de la rue Saint Denis_ est une monographie qu’il consacre au quartier où il partage des jours heureux avec son voisinage en faisant tomber quelques idées reçues, par exemple celle selon laquelle les Parisiens ne seraient pas sociables et avec une même facilité, quelques mythes qu’il est bon de voir enfin éclairés au coin du bon sens.
 Dépôt légal à la BNF 0000001218328
 
-Et le dernier: _Conversations avec mon coiffeur_ où la pensée occidentale héritée du christianisme et comparée à celle qui a donné naissance à la culture chinoise.
+_Conversations avec mon coiffeur_ compare la pensée occidentale héritée du christianisme à celle qui a donné naissance à la culture chinoise.
 Dépôt légal à la BNF 10000001357347
+
+_Éloge du divan_ est une auto-psychanalyse sans analyste ni divan. Cette exploration intime va progressivement prendre une dimension inattendue : celle d'une remise en question des fondements de notre civilisation.
 
 Ce tableau serait incomplet sans la touche de distance amusée qui lui valut d’être intronisé Beurdignaud dans une fratrie de joyeux drilles, les Beurdins de Bourbon-Lancy.
 <https://www.lejsl.com/societe/2022/09/24/la-fratrie-des-beurdins-intronise-un-beurdiniaud-aux-multiples-facettes-artistiques>
